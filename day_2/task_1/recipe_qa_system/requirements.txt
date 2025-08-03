@@ -1,0 +1,9 @@
+langchain
+langchain-community
+chromadb
+streamlit
+python-dotenv
+zai-sdk
+numpy
+pandas
+sentence-transformers
